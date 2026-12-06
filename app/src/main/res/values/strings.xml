@@ -1,0 +1,148 @@
+<resources>
+    <string name="app_name">E-Absensi MTs Al-Hikmah</string>
+
+    <!-- Login Screen -->
+    <string name="badge_madrasah_resmi">Portal Resmi Guru &amp; Wali Kelas</string>
+    <string name="login_welcome_title">Assalamu\'alaikum, Bapak/Ibu Guru</string>
+    <string name="login_welcome_subtitle">Catat dan pantau kehadiran siswa Kelas 7, 8, dan 9 MTs Al-Hikmah secara cepat dengan satu tangan.</string>
+    <string name="fitur_1_judul">Pilih Kelas &amp; Tanggal Cepat</string>
+    <string name="fitur_1_desc">Akses langsung Kelas 7, Kelas 8, dan Kelas 9 setiap hari.</string>
+    <string name="fitur_2_judul">Data Siswa Otomatis Tersedia</string>
+    <string name="fitur_2_desc">Daftar siswa lengkap dengan NIS langsung siap diabsen.</string>
+    <string name="fitur_3_judul">Tersimpan Aman di Cloud</string>
+    <string name="fitur_3_desc">Tercatat otomatis siapa guru penginput dan waktu inputnya.</string>
+    <string name="login_google_button">Masuk dengan Akun Google</string>
+    <string name="login_username_label">Username</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_submit_button">Masuk</string>
+    <string name="login_loading_button">Memverifikasi Akun Guru…</string>
+    <string name="login_cancelled_msg">Proses masuk dibatalkan. Silakan pilih akun Google untuk melanjutkan.</string>
+    <string name="login_footer_hint">Gunakan akun Guru MTs Al-Hikmah untuk mengakses data kelas.</string>
+    <string name="cd_logo_madrasah">Logo MTs Al-Hikmah</string>
+    <string name="cd_username">Username</string>
+    <string name="cd_tampilkan_password">Tampilkan Password</string>
+    <string name="cd_sembunyikan_password">Sembunyikan Password</string>
+    <string name="cd_ikon_error">Ikon Peringatan Kesalahan</string>
+
+    <!-- Beranda Screen -->
+    <string name="beranda_tanggal_absensi_label">Tanggal Kehadiran</string>
+    <string name="badge_hari_ini">Hari Ini</string>
+    <string name="action_hari_ini">Ke Hari Ini</string>
+    <string name="cd_hari_sebelumnya">Hari Sebelumnya</string>
+    <string name="cd_hari_berikutnya">Hari Berikutnya</string>
+    <string name="beranda_pilih_kelas_title">Pilih Kelas</string>
+    <string name="beranda_pilih_kelas_subtitle">Ketuk kartu kelas untuk memilih dan memeriksa status absensi</string>
+    <string name="beranda_tahun_ajaran_badge">TA 2026/2027</string>
+    <string name="beranda_jumlah_siswa_format">%1$d Siswa Aktif</string>
+    <string name="status_sudah_diabsen">Sudah Diabsen</string>
+    <string name="status_belum_diabsen">Belum Diabsen</string>
+    <string name="beranda_diinput_oleh_format">Oleh %1$s • %2$s</string>
+    <string name="beranda_daftar_siswa_kelas_title">Daftar Siswa %1$s</string>
+    <string name="beranda_siswa_kosong_msg">Belum ada siswa aktif terdaftar di kelas ini.</string>
+    <string name="beranda_nis_format">NIS: %1$s</string>
+
+    <!-- Actions & Dialogs -->
+    <string name="action_input_absensi">Isi Absensi</string>
+    <string name="action_edit_absensi">Edit Absensi</string>
+    <string name="action_rekap_bulanan">Rekap Bulan</string>
+    <string name="action_keluar">Keluar</string>
+    <string name="action_batal">Batal</string>
+    <string name="action_pilih">Pilih Tanggal</string>
+    <string name="action_coba_lagi">Coba Lagi</string>
+    <string name="action_muat_data_contoh">Muat Data Kelas 7, 8 &amp; 9</string>
+    <string name="cd_tombol_keluar">Keluar dari akun guru</string>
+    <string name="dialog_logout_title">Keluar dari Akun Guru?</string>
+    <string name="dialog_logout_message">Anda akan keluar dari sesi E-Absensi MTs Al-Hikmah. Data absensi yang sudah tersimpan di cloud tetap aman.</string>
+
+    <!-- States -->
+    <string name="beranda_loading_title">Memuat Data Kelas &amp; Siswa…</string>
+    <string name="beranda_loading_subtitle">Menyiapkan daftar Kelas 7, 8, dan 9 MTs Al-Hikmah</string>
+    <string name="beranda_error_title">Gagal Memuat Data</string>
+    <string name="beranda_empty_title">Data Kelas Belum Tersedia</string>
+    <string name="beranda_empty_subtitle">Tekan tombol di bawah untuk membuat data contoh Kelas 7, Kelas 8, dan Kelas 9 beserta siswa fiktif.</string>
+
+    <!-- Input & Edit Absensi Screen -->
+    <string name="cd_kembali_beranda">Kembali ke Beranda</string>
+    <string name="input_absensi_title">Input Absensi Harian</string>
+    <string name="input_absensi_header_format">Absensi %1$s</string>
+    <string name="input_absensi_loading_msg">Memuat daftar siswa dan data kehadiran…</string>
+    <string name="input_absensi_offline_warning">Koneksi internet terputus. Pastikan jaringan aktif sebelum menekan tombol Simpan.</string>
+    <string name="input_absensi_edit_mode_title">Mode Edit • Absensi Sudah Tersimpan</string>
+    <string name="input_absensi_edit_mode_subtitle">Terakhir diinput oleh %1$s pada %2$s. Anda dapat mengubah status dan menyimpan ulang.</string>
+    <string name="input_absensi_quick_hint">Scan QR atau pilih status kehadiran siswa.</string>
+    <string name="action_semua_hadir">Semua Hadir</string>
+    <string name="label_keterangan_izin">Keterangan Izin (Opsional)</string>
+    <string name="label_keterangan_sakit">Keterangan Sakit (Opsional)</string>
+    <string name="placeholder_keterangan_opsional">Contoh: Acara keluarga / Surat dokter</string>
+    <string name="action_simpan_absensi">Simpan Absensi</string>
+    <string name="action_simpan_perubahan_absensi">Simpan Perubahan Absensi</string>
+    <string name="action_menyimpan_absensi">Menyimpan ke Cloud…</string>
+
+    <!-- Dialog Konfirmasi Simpan & Perubahan Belum Disimpan -->
+    <string name="dialog_konfirmasi_simpan_title">Konfirmasi Ringkasan Absensi</string>
+    <string name="dialog_catatan_tidak_hadir_header">Rincian Siswa Tidak Hadir:</string>
+    <string name="dialog_dan_siswa_lainnya_format">…dan %1$d siswa lainnya</string>
+    <string name="dialog_semua_siswa_hadir_info">Alhamdulillah, seluruh siswa hadir pada hari ini.</string>
+    <string name="dialog_pencatat_format">Diinput oleh: %1$s</string>
+    <string name="action_ya_simpan">Ya, Simpan</string>
+    <string name="action_periksa_lagi">Periksa Lagi</string>
+    <string name="dialog_unsaved_title">Perubahan Belum Disimpan</string>
+    <string name="dialog_unsaved_msg">Anda telah mengubah data kehadiran siswa tetapi belum menyimpannya. Yakin ingin kembali ke Beranda?</string>
+    <string name="action_keluar_tanpa_simpan">Kembali Tanpa Simpan</string>
+    <string name="action_lanjut_isi">Lanjut Mengisi</string>
+
+    <!-- Rekap Bulanan Screen -->
+    <string name="rekap_bulanan_title">Rekap Absensi Bulanan</string>
+    <string name="rekap_loading_msg">Menghitung rekap kehadiran bulanan siswa…</string>
+    <string name="rekap_pilih_kelas_label">Pilih Kelas &amp; Bulan Rekap</string>
+    <string name="cd_bulan_sebelumnya">Bulan Sebelumnya</string>
+    <string name="cd_bulan_berikutnya">Bulan Berikutnya</string>
+    <string name="cd_salin_rekap">Salin Teks Rekap</string>
+    <string name="snackbar_rekap_disalin">Teks rekap berhasil disalin ke papan klip ( siap ditempel di WhatsApp ).</string>
+    <string name="rekap_hari_efektif_format">%1$d Hari Absensi Tercatat</string>
+    <string name="rekap_rata_kehadiran_format">Rata-rata Hadir: %1$d%%</string>
+    <string name="rekap_belum_ada_data_bulan_msg">Belum ada absensi yang diinput untuk %1$s pada bulan %2$s.</string>
+    <string name="rekap_col_no">No</string>
+    <string name="rekap_col_nama_siswa">Nama &amp; NIS Siswa</string>
+    <string name="action_bagikan_teks_wa">Bagikan Teks / WA</string>
+    <string name="action_ekspor_csv_excel">CSV / Excel</string>
+    <string name="action_ekspor_pdf">Ekspor PDF</string>
+
+    <!-- Peran & Akses (RBAC) -->
+    <string name="role_badge_admin">Admin Madrasah</string>
+    <string name="role_badge_guru">Guru Pengampu</string>
+    <string name="action_panel_admin">Panel Admin</string>
+    <string name="beranda_wali_kelas_format">Pengampu: %1$s</string>
+    <string name="beranda_wali_belum_diatur">Pengampu: Belum diatur</string>
+    <string name="beranda_guru_belum_ada_kelas_title">Belum Ada Kelas Diampu</string>
+    <string name="beranda_guru_belum_ada_kelas_subtitle">Belum ada kelas yang ditugaskan. Hubungi admin.</string>
+
+    <!-- Layar Akses Ditolak (Belum Terdaftar) -->
+    <string name="unauth_title">Akses Belum Terdaftar</string>
+    <string name="unauth_subtitle">Akun belum terdaftar. Hubungi admin madrasah.</string>
+    <string name="unauth_hint">Akun belum terdaftar. Hubungi admin madrasah.</string>
+    <string name="action_periksa_ulang_akses">Periksa Ulang Akses</string>
+    <string name="action_ganti_akun_google">Keluar</string>
+    <string name="verifikasi_peran_loading">Memverifikasi hak akses akun…</string>
+
+    <!-- Panel Admin Screen -->
+    <string name="admin_panel_title">Panel Admin Madrasah</string>
+    <string name="admin_panel_subtitle">Kelola Kelas, Siswa, Impor CSV &amp; Guru Pengampu</string>
+    <string name="admin_tab_kelas">Kelas &amp; Wali</string>
+    <string name="admin_tab_siswa">Siswa &amp; CSV</string>
+    <string name="admin_tab_guru">Guru &amp; Admin</string>
+    <string name="action_tambah_kelas">Tambah Kelas</string>
+    <string name="action_edit_kelas">Edit</string>
+    <string name="action_atur_pengampu">Atur Guru Pengampu</string>
+    <string name="action_tambah_siswa">Tambah Siswa</string>
+    <string name="action_impor_csv">Impor CSV</string>
+    <string name="action_pindah_kelas">Pindah Kelas</string>
+    <string name="action_nonaktifkan">Nonaktifkan</string>
+    <string name="action_aktifkan">Aktifkan</string>
+    <string name="action_tambah_guru_admin">Tambah Guru / Admin</string>
+    <string name="action_simpan">Simpan</string>
+    <string name="dialog_impor_csv_title">Impor Data Siswa (CSV)</string>
+    <string name="dialog_impor_csv_subtitle">Format kolom wajib: nis, nama, kelas (contoh: 2607009, Budi Santoso, Kelas 7)</string>
+    <string name="action_pilih_file_csv_hp">Pilih File CSV dari HP</string>
+    <string name="label_tempel_csv">Atau tempel teks CSV langsung di bawah ini:</string>
+</resources>

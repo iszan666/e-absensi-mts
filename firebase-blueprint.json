@@ -1,0 +1,224 @@
+{
+  "entities": {
+    "Pengaturan": {
+      "title": "Pengaturan",
+      "description": "Dokumen penanda bootstrap Admin Utama pertama kali",
+      "type": "object",
+      "properties": {
+        "adminEmail": {
+          "type": "string",
+          "description": "Email Admin Utama yang pertama kali menginisialisasi sistem"
+        },
+        "adminUid": {
+          "type": "string",
+          "description": "UID Admin Utama"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu bootstrap sistem (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": ["adminEmail", "adminUid", "createdAt"]
+    },
+    "Pengguna": {
+      "title": "Pengguna",
+      "description": "Data akun Guru dan Admin yang diizinkan mengakses aplikasi (ID dokumen adalah email huruf kecil)",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "description": "Alamat email Google pengguna (huruf kecil)"
+        },
+        "nama": {
+          "type": "string",
+          "description": "Nama lengkap guru atau admin"
+        },
+        "peran": {
+          "type": "string",
+          "enum": ["ADMIN", "GURU"],
+          "description": "Peran pengguna di aplikasi (ADMIN atau GURU)"
+        },
+        "aktif": {
+          "type": "boolean",
+          "description": "Status keaktifan akun pengguna"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu pembuatan dokumen (FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu pembaruan terakhir (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": ["email", "nama", "peran", "aktif", "createdAt", "updatedAt"]
+    },
+    "Kelas": {
+      "title": "Kelas",
+      "description": "Data kelas madrasah tsanawiyah MTs Al-Hikmah beserta wali/guru pengampunya",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "UID pembuat/pengelola kelas"
+        },
+        "nama": {
+          "type": "string",
+          "description": "Nama kelas (contoh: Kelas 7, Kelas 8, Kelas 9)"
+        },
+        "tahunAjaran": {
+          "type": "string",
+          "description": "Tahun ajaran aktif (contoh: 2026/2027)"
+        },
+        "urutan": {
+          "type": "integer",
+          "description": "Urutan tampilan kelas"
+        },
+        "waliGuruEmail": {
+          "type": "string",
+          "description": "Email guru pengampu/wali kelas (huruf kecil, kosong jika belum diatur)"
+        },
+        "waliGuruNama": {
+          "type": "string",
+          "description": "Nama guru pengampu/wali kelas"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu pembuatan dokumen (FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu pembaruan terakhir (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": ["userId", "nama", "tahunAjaran", "urutan", "waliGuruEmail", "waliGuruNama", "createdAt", "updatedAt"]
+    },
+    "Siswa": {
+      "title": "Siswa",
+      "description": "Data siswa MTs Al-Hikmah pada suatu kelas",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "UID admin pembuat/pengelola data"
+        },
+        "nama": {
+          "type": "string",
+          "description": "Nama lengkap siswa"
+        },
+        "nis": {
+          "type": "string",
+          "description": "Nomor Induk Siswa (NIS)"
+        },
+        "kelasId": {
+          "type": "string",
+          "description": "ID referensi dokumen kelas"
+        },
+        "waliGuruEmail": {
+          "type": "string",
+          "description": "Email guru pengampu kelas siswa ini untuk otorisasi kueri Guru"
+        },
+        "aktif": {
+          "type": "boolean",
+          "description": "Status keaktifan siswa"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu pembuatan dokumen (FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu pembaruan terakhir (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": ["userId", "nama", "nis", "kelasId", "waliGuruEmail", "aktif", "createdAt", "updatedAt"]
+    },
+    "Absensi": {
+      "title": "Absensi",
+      "description": "Dokumen absensi per kelas per tanggal",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "UID guru/admin yang pertama kali membuat dokumen"
+        },
+        "kelasId": {
+          "type": "string",
+          "description": "ID kelas yang diabsen"
+        },
+        "namaKelas": {
+          "type": "string",
+          "description": "Nama kelas yang diabsen"
+        },
+        "waliGuruEmail": {
+          "type": "string",
+          "description": "Email guru pengampu kelas saat absensi disimpan"
+        },
+        "tanggal": {
+          "type": "string",
+          "description": "Tanggal absensi dalam format yyyy-MM-dd"
+        },
+        "bulanTahun": {
+          "type": "string",
+          "description": "Bulan dan tahun absensi dalam format yyyy-MM untuk rekap bulanan"
+        },
+        "statusSiswa": {
+          "type": "object",
+          "description": "Peta status kehadiran tiap siswa (siswaId -> HADIR/IZIN/SAKIT/ALPA)"
+        },
+        "keteranganSiswa": {
+          "type": "object",
+          "description": "Peta keterangan opsional tiap siswa untuk izin atau sakit (siswaId -> teks keterangan)"
+        },
+        "diinputOleh": {
+          "type": "string",
+          "description": "Nama atau email guru yang menginput absensi"
+        },
+        "diinputOlehUid": {
+          "type": "string",
+          "description": "UID guru yang menginput absensi"
+        },
+        "waktuInput": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu input absensi (FieldValue.serverTimestamp())"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Waktu pembuatan awal dokumen (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": ["userId", "kelasId", "namaKelas", "waliGuruEmail", "tanggal", "bulanTahun", "statusSiswa", "diinputOleh", "diinputOlehUid", "waktuInput", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/pengaturan/{docId}": {
+      "schema": "Pengaturan",
+      "description": "Koleksi pengaturan dan penanda bootstrap Admin pertama"
+    },
+    "/pengguna/{emailId}": {
+      "schema": "Pengguna",
+      "description": "Koleksi daftar pengguna (Admin dan Guru) berdasarkan email"
+    },
+    "/kelas/{kelasId}": {
+      "schema": "Kelas",
+      "description": "Koleksi daftar kelas madrasah"
+    },
+    "/siswa/{siswaId}": {
+      "schema": "Siswa",
+      "description": "Koleksi daftar siswa madrasah"
+    },
+    "/absensi/{absensiId}": {
+      "schema": "Absensi",
+      "description": "Koleksi catatan absensi harian per kelas per tanggal"
+    }
+  }
+}

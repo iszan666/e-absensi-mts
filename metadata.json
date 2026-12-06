@@ -1,0 +1,6 @@
+{
+  "name": "E-Absensi MTs Al-Hikmah",
+  "description": "Aplikasi pencatatan kehadiran siswa madrasah tsanawiyah MTs Al-Hikmah untuk guru dan wali kelas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

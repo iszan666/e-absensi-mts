@@ -1,0 +1,6 @@
+{
+  "summary":  "Rencana implementasi Tahap 3: Manajemen Peran Admin & Guru (RBAC), pembatasan akses berbasis email terdaftar (pengguna pertama otomatis menjadi Admin Utama), Panel Admin untuk kelola Kelas, Siswa (tambah, edit, nonaktifkan, pindah kelas, impor CSV file/teks dengan kolom nis, nama, kelas), penugasan 1 Guru Wali Kelas per Kelas, pembatasan tampilan Guru hanya untuk kelas yang diampu, serta pembaruan Firestore Security Rules.",
+  "updatedAt":  "2026-11-02T10:05:03.332239841Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
